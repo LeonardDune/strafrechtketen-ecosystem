@@ -1,0 +1,10 @@
+@prefix def: <https://data.justitie.nl/ont/srk/srk#> .
+@prefix gufo: <https://nemo-ufes.github.io/gufo/> .
+
+
+# --- Domeinontologie Strafrecht ---
+def:NatuurlijkPersoon a gufo:Kind .
+def:Verdachte a gufo:Role .
+def:StrafbaarFeit a gufo:Kind .
+def:Verdenking a gufo:Relator ; gufo:mediates def:Verdachte, def:StrafbaarFeit .
+def:Aanhouding a gufo:Event ; gufo:bringsAbout def:Verdenking .

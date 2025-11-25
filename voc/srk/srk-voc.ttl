@@ -1,0 +1,30 @@
+@prefix srkvoc:    <https://data.justitie.nl/voc/srk/srk-voc#> .
+@prefix srkont: <https://data.justitie.nl/ont/srk/srk-ont#> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+
+# --- Begrippenkader Strafrecht ---
+
+srkvoc:NatuurlijkPersoon
+    a skos:Concept ;
+    skos:prefLabel "Natuurlijk persoon"@nl ;
+    skos:exactMatch srkont:NatuurlijkPersoon .
+
+srkvoc:Verdachte
+    a skos:Concept ;
+    skos:prefLabel "Verdachte"@nl ;
+    skos:exactMatch srkont:Verdachte .
+
+srkvoc:StrafbaarFeit
+    a skos:Concept ;
+    skos:prefLabel "Strafbaar feit"@nl ;
+    skos:exactMatch srkont:StrafbaarFeit .
+
+srkvoc:Verdenking
+    a skos:Concept ;
+    skos:prefLabel "Verdenking"@nl ;
+    skos:exactMatch srkont:Verdenking .
+
+srkvoc:Aanhouding
+    a skos:Concept ;
+    skos:prefLabel "Aanhouding"@nl ;
+    skos:exactMatch srkont:Aanhouding .

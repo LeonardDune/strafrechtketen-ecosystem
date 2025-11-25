@@ -1,0 +1,30 @@
+@prefix cim: <https://data.justitie.nl/cim/srk/srk-cim#> .
+@prefix mim: <https://docs.geostandaarden.nl/mim/def#> .
+@prefix def: <https://data.justitie.nl/def/strafrecht#> .
+@prefix kb: <https://data.justitie.nl/kb/strafrecht#> .
+
+
+# --- Conceptueel Informatiemodel (MIM) extensie ---
+cim:NatuurlijkPersoonOT a mim:Objecttype ; 
+mim:duidtAan def:NatuurlijkPersoon ; 
+mim:heeftBegrip kb:NatuurlijkPersoon .
+
+
+cim:VerdachteOT a mim:Objecttype ; 
+mim:duidtAan def:Verdachte ; 
+mim:heeftBegrip kb:Verdachte .
+
+
+cim:StrafbaarFeitOT a mim:Objecttype ; 
+mim:duidtAan def:StrafbaarFeit ; 
+mim:heeftBegrip kb:StrafbaarFeit .
+
+
+cim:VerdenkingRT a mim:Relatietype ; 
+mim:duidtAan def:Verdenking ; 
+mim:heeftBegrip kb:Verdenking .
+
+
+cim:AanhoudingET a mim:Eventtype ; 
+mim:duidtAan def:Aanhouding ; 
+mim:heeftBegrip kb:Aanhouding .

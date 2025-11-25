@@ -1,0 +1,15 @@
+@prefix gufo: <https://nemo-ufes.github.io/gufo/> .
+@prefix gskos: <https://data.justitie.nl/voc/ufo/gufo-voc#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+
+# --- gUFO begrippenkader (SBB) ---
+gskos:Agent a skos:Concept ; 
+skos:prefLabel "Agent"@nl ; 
+skos:definition "Een onafhankelijk bestaand object dat handelt"@nl ; 
+skos:inScheme gskos:Scheme .
+
+gskos:Scheme a skos:ConceptScheme ; 
+skos:prefLabel "gUFO begrippenkader"@nl .
+
+
